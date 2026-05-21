@@ -1,0 +1,12 @@
+[project]
+name = "ProductManager-72e5"
+version = "1.0.0"
+authors = [
+    { name = "Zachary" },
+]
+description = "一个基于 Django 的简易商品管理与展示系统。"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["product_core", "products"]
